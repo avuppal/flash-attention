@@ -1292,3 +1292,4 @@ inline __device__ void combine_attn_seqk_parallel(const Params &params) {
 }
 
 } // namespace FLASH_NAMESPACE
+# SuperPOD tiling opt from superpod-validator\n// NVSwitch ring latency sim informs BLOCK_M=128.
